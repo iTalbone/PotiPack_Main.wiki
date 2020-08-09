@@ -23,9 +23,14 @@ Para implementar o sistema no seu projeto, siga os seguintes passos:
 
 ### Passo 1 - Inicialização
 
+Nas funções de inicialização cheque a existência do diretório `%appdata%/PotiPack/GLD/`. 
 
+**Caso A: Diretório não existe**
 
-`%appdata%/PotiPack/CHAVE/`
+Exiba uma mensagem de aviso ao usuário. A ausência do diretório pode significar que o jogo foi distribuído separadamente do pack, ou que o [Launcher] não tem autoridades de escrita e leitura no sistema do usuário.
 
+O conteúdo da mensagem é de critério de cada equipe, mas ela deve conter informações sobre a causa do erro (`A pasta %appdata%/PotiPack/GLD não foi encontrada`) e possíveis soluções (`Executar o jogo através do Launcher`).
 
+**Caso B: Diretório existe**
 
+Dentro do diretório `%appdata%/PotiPack/GLD` crie um arquivo vazio de nome 
