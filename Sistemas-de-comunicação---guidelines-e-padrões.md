@@ -27,7 +27,7 @@ Nas funções de inicialização cheque a existência do diretório `%appdata%/P
 
 **Caso A: Diretório não existe**
 
-Exiba uma mensagem de aviso ao usuário. A ausência do diretório pode significar que o jogo foi distribuído separadamente do pack, ou que o [Launcher] não tem autoridades de escrita e leitura no sistema do usuário.
+Exiba uma mensagem de aviso ao usuário. A ausência do diretório pode significar que o jogo foi executado antes do launcher, ou que foi distribuído separadamente do pack, ou que o [Launcher] não tem autoridades de escrita e leitura no sistema do usuário, etc.
 
 O conteúdo da mensagem é de critério de cada equipe, mas ela deve conter informações sobre a causa do erro (`A pasta %appdata%/PotiPack/GLD não foi encontrada`) e possíveis soluções (`Executar o jogo através do Launcher`).
 
