@@ -15,7 +15,7 @@ O sistema de GLDs permitirá que o [Launcher] saiba quando e qual jogo está abe
 
 Utilizaremos o caminho padrão para dados de aplicações no Windows `%appdata%` para realizar nossas comunicações por meio do [Launcher], que em sua inicialização, checa o caminho `%appdata%/PotiPack/GLD`, criando os diretórios caso não existam. 
 
-A frequência de checagem dos GLDs pelo [Launcher] é de uma vez a cada 3 segundos, ou seja, 0.75Hz. _(Valor não é final)_
+A frequência de checagem dos GLDs pelo [Launcher] é de 0.33Hz - aproximadamente uma vez a cada 3 segundos. _(Valor não é final)_
  
 ## Implementação
 
