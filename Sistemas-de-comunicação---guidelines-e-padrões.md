@@ -16,7 +16,7 @@ O sistema GLD permitirá que o [Launcher] saiba quando e qual jogo está aberto,
 Utilizaremos o caminho padrão para dados de aplicações no Windows `%appdata%` para realizar nossas comunicações por meio do [Launcher], que em sua inicialização, checa o caminho `%appdata%/PotiPack/GLD`, criando os diretórios caso não existam. 
 
 
-O [Launcher] checa o GLD continuamente numa frequência de  2Hz - 2 vezes por segundo _(Valor não é final)_
+* O [Launcher] checa o GLD continuamente numa frequência de 1 vez por segundo _(Valor não é final)_
  
 ## Implementação
 
@@ -38,6 +38,15 @@ Crie um arquivo vazio dentro do diretório `%appdata%/PotiPack/GLD` com o nome `
 
 ### Passo 2 - Loop
 
-Enquanto o jogo estiver aberto, deverá checar o GLD em uma frequencia igual ou maior que a frequência de checagem de GLDs do [Launcher] (2Hz _ou_ 2 vezes por segundo). 
+Durante o seu loop de jogo, realize uma checagem do arquivo `%appdata%/PotiPack/GLD/ish.gld` 1 vez por segundo.
+
+**Caso A: Arquivo não existe**
+
+Tudo certo! Crie o arquivo vazio novamente e realize o check novamente daqui a 1 segundo
+
+**Caso B: Arquivo existe**
+
+Isso significa que o launcher não está operando como esperado. se o arquivo não tiver sido deletado após 3 checagens, exiba em algum local da sua interface um aviso de que o launcher não está respondendo.
+
 
 
